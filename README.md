@@ -68,7 +68,7 @@ what is weak and how to fix it.
 Nothing to install except Python 3.8+.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/webshield-pro.git
+git clone https://github.com/whoami592/webshield_pro.git
 cd webshield-pro
 python webshield_pro.py
 ```
